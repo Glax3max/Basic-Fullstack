@@ -1,0 +1,10 @@
+# Ignore all node_modules folders
+node_modules/
+
+# Ignore all package-lock.json files
+package-lock.json
+
+# Optional but recommended
+.env
+dist/
+build/
